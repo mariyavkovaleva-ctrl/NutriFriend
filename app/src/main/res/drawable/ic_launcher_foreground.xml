@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Apple body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,44 C46,36 33,37 29,47 C24,59 30,74 40,80 C46,83 50,80 54,80 C58,80 62,83 68,80 C78,74 84,59 79,47 C75,37 62,36 54,44 Z" />
+    <!-- Leaf -->
+    <path
+        android:fillColor="#CFF5E4"
+        android:pathData="M57,42 C60,32 68,28 76,29 C75,38 70,45 60,45 Z" />
+    <!-- Stem -->
+    <path
+        android:strokeColor="#0C8F5E"
+        android:strokeWidth="2.5"
+        android:pathData="M54,44 C54,39 55,35 57,32" />
+</vector>
